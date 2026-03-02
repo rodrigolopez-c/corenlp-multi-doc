@@ -1,0 +1,44 @@
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+src/main/resources/documents/*.txt
+
+
+# Compiled files
+*.class
+
+# Logs
+*.log
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temp files
+*.tmp
+*.swp
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# CoreNLP models (if manually downloaded)
+*.ser.gz
+
+# Environment files
+.env
